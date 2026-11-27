@@ -5,6 +5,7 @@ src/main/resources/hibernate.cfg.xml
 target/
 
 # Eclipse
+.metadata/
 .classpath
 .project
 .settings/
